@@ -15,7 +15,9 @@ Open a projects's `index.html` using Live Server.
 See this `screenshots/` folder.
 
 ## Live Links
-Add deployment links here after publishing
+- Portfolio: https://sakshipant.github.io/WeIntern-Week1-Assignment/portfolio/
+- Cafe Himalayas: https://sakshipant.github.io/WeIntern-Week1-Assignment/business-landing/
+- CSS Challenge: https://sakshipant.github.io/WeIntern-Week1-Assignment/css-challenge/
 
 ## Author
 Sakshi Pant
