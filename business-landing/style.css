@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, sans-serif;
+    Background-color: #fff8ef;
+    color: #35251d;
+}
+#menu article {
+    background-color: white;
+    padding: 16px;
+    margin: 12px 0;
+    border-radius: 10px;
+}
+nav{
+    display: flex;
+    gap: 20px;
+    padding: 16px;
+    background-color: #35251d;
+
+}
+nav a{
+    color: white;
+    text-decoration: none;
+}
+nav a:hover{
+   color: #b66a3c;
+}
+form{
+    display: grid;
+    gap: 10px;
+    max-width: 450px;
+}
+input,
+ textarea,
+ button {
+    padding: 10px;
+   font: inherit;
+}
+textarea {
+    min-height: 100px;
+}
+button{
+    background-color: #35251d;
+    color: white;
+    border: 0;
+    border-radius: 6px;
+    cursor: pointer;
+}
+#services article{
+    background-color: white;
+    padding: 16px;
+    margin: 12px 0;
+    border-radius: 10px;
+}
+.btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 12px 20px;
+    background-color: #8b4a2f;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+.btn:hover{
+    background-color: #63331f;
+}
